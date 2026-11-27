@@ -2,7 +2,7 @@
 
 
 
-<form action="" method="">
+<form action="forms2.php" method="POST">
     <div class="container border border-warning rounded-5 mt-8">
         <div class="row my-5">
             <div class="col d-flex justify-content-center">
