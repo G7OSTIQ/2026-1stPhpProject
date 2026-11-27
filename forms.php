@@ -2,7 +2,7 @@
 
 
 
-<form action="" method="">
+<form action="form2.php" method="post">
     <div class="container border border-warning rounded-5 mt-8">
         <div class="row my-5">
             <div class="col d-flex justify-content-center">
@@ -86,7 +86,7 @@
 
         <div class="row my-3">
             <div class="col d-flex justify-content-end">
-                <button type="submit" class="btn-subtle theme-warning">Submit</button>
+                <button type="submit" name ="submit_button" class="btn-subtle theme-warning">Submit</button>
             </div>
             <div class="col">
                 <button type="reset" class="btn-subtle theme-danger">Reset</button>
