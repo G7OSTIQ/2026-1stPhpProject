@@ -18,6 +18,8 @@ function loadUsers($conn){
 }
 
 function loadUser($conn,$userId){
+
+/*
     $sql = "SELECT * FROM user WHERE id = ?;";
     $stmt = mysqli_stmt_init($conn);
 
@@ -39,7 +41,56 @@ function loadUser($conn,$userId){
         return false;
     }
 
+    */
+
 }
+
+function register($conn, $username,$firstName, $lastName,$dob, $email, $password){
+    $sql = "INSERT INTO user(username,firsName, lastName, dob, email, password, userTypeid) VALUES(?, ?, ?,?, ?, ?, ?);";
+    $stmt = mysqli_stmt_init($conn);
+
+    if(!mysqli_stmmt_prepare($stmt,$sql)){
+        header("location: ../register.php");
+        exit();
+    }
+
+    $userTypeId = 2;
+
+    mysqli_stmt_bind_param($stmt, "ssssssi", $username, $firstName, $lastName,$dob, $email, $password,userTypeId);
+
+    mysqli_stmt_execute($stmt); //like how we did in lv 4 
+    mysqli_stmt_close($stmt);
+
+}
+
+
+function emptyRegistrationInput($username,$firstName, $lastName,$dob, $email, $password, $confirmPassword){
+    if(empty($username ) || empty($firstName) || empty($lastName ) || empty($dob ) ||  empty($email ) ||  empty($password ) ||  empty($confirmPassword )  ){
+    return true;{
+
+    
+           }
+   }
+
+function passwordsMatch($password, $confirmPassword){
+    if($password == $confirmPassword){
+        return true;
+        
+        }
+}
+
+function invalidUsername($username){
+    if(!preg_match("/^[a-zA-Z0-9]*$", $username)){
+            return true;
+        }
+}
+
+function invalidEmail($email){
+    if(!filter_var($email, FILTER_VALIDATE_EMAIL)){
+            return true;
+        }
+}
+
 
 
 ?>
