@@ -26,7 +26,7 @@
                             <label for="username">Username:</label>
                         </div>
                         <div class="col-9 form-field">
-                            <input type="text" id="username" name="username" placeholder="joeborg" class="form-control rounded-3" disabled>
+                            <input type="text" id="username" name="username" placeholder="joeborg" class="form-control rounded-3" disabled value="<?php echo $user['username'];?>" >
                         </div>
                     </div>
 
@@ -35,7 +35,7 @@
                             <label for="firstName">Name:</label>
                         </div>
                         <div class="col-9 form-field">
-                            <input type="text" id="firstName" name="firstName" placeholder="Joe" class="form-control rounded-3">
+                            <input type="text" id="firstName" name="firstName" placeholder="Joe" class="form-control rounded-3" value="<?php echo $user['firstName'];?>">
                         </div>
                     </div>
 
@@ -44,7 +44,7 @@
                             <label for="lastName">Surname:</label>
                         </div>
                         <div class="col-9 form-field">
-                            <input type="text" id="lastName" name="lastName" placeholder="Borg" class="form-control rounded-3">
+                            <input type="text" id="lastName" name="lastName" placeholder="Borg" class="form-control rounded-3" value="<?php echo $user['lastName'];?>">
                         </div>
                     </div>
 
@@ -53,7 +53,7 @@
                             <label for="dob">Date of Birth:</label>
                         </div>
                         <div class="col-9 form-field">
-                            <input type="date" id="dob" name="dob" placeholder="Borg" class="form-control rounded-3">
+                            <input type="date" id="dob" name="dob" placeholder="Borg" class="form-control rounded-3" value="<?php echo $user['dob'];?>">
                         </div>
                     </div>
 
@@ -62,7 +62,7 @@
                             <label for="email">Email:</label>
                         </div>
                         <div class="col-9 form-field">
-                            <input type="email" id="email" name="email" placeholder="joeborg@gmail.com" class="form-control rounded-3" disabled>
+                            <input type="email" id="email" name="email" placeholder="joeborg@gmail.com" class="form-control rounded-3" disabled value="<?php echo $user['email'];?>">
                         </div>
                     </div>
 
