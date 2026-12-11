@@ -18,24 +18,28 @@ body{
     color:var(--bs-red-800);
 }
 
-#registrationForm .form-control{
+#registrationForm .form-control,
+#userForm .form-control{
     color:var(--bs-red-800);
     background-color: var(--bs-brown-050);
     border-color:var(--bs-red-800);
 }
 
-#registrationForm .form-control:focus{
+#registrationForm .form-control:focus,
+#userForm .form-control:focus{
     box-shadow: inset 0px 0px 4px 1px rgba(138, 21, 21, 0.62);
     -webkit-box-shadow: inset 0px 0px 4px 1px rgba(138, 21, 21, 0.62);
     outline:none;
 } 
 
-#registrationForm button{
+#registrationForm button,
+#userForm button{
     background-color: var(--bs-red-800);
     border:1px solid var(--bs-red-800);
 }
 
-#registrationForm button:hover{
+#registrationForm button:hover,
+#userForm button:hover{
     background-color: var(--bs-brown-050);
     color:var(--bs-red-800);
 }
