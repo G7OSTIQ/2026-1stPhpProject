@@ -73,7 +73,7 @@
 
         <div class="row my-5">
             <div class="col d-flex justify-content-center">
-                <button type="submit" class="btn-solid theme-danger">Submit</button>
+                <button type="submit" class="btn-solid theme-danger" id="sumbit" name="submit">Submit</button>
             </div>
         </div>
 
